@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Uploaded files
+uploads/
+
+# Session storage
+sessions/
+
+# App data (users, etc)
+data/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+
+# npm cache
+package-lock.json
